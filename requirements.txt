@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+pypdf
+openai
+faiss-cpu
+python-dotenv
+tiktoken
+pytest
+httpx
+black
+pymysql
+cryptography
+google-generativeai
